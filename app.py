@@ -1,3 +1,4 @@
+# KR2: Klimenko
 import os
 import socket
 
